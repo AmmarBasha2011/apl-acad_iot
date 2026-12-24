@@ -1,0 +1,20 @@
+{
+  "name": "acad_iot",
+  "package": "acad-iot",
+  "version": "1.0.0",
+  "title": "مكتبة acad_iot للغة APL",
+  "description": "مكتبة acad_iot للغة APL. كلمات عربية للغة APL تلف حزمة acad_iot.",
+  "entry": "acad_iot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acad-iot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acad_iot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acad_iot"
+}
